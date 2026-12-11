@@ -1,0 +1,22 @@
+[
+  {"id": "m01", "language": "hinglish", "message": "Mera order kaha pahucha?", "expected": "ORDER_STATUS"},
+  {"id": "m02", "language": "hinglish", "message": "Paise kat gaye but order confirm nahi hua", "expected": "PAYMENT_ISSUE"},
+  {"id": "m03", "language": "hinglish", "message": "COD pe order karna hai", "expected": "PRODUCT_QUERY"},
+  {"id": "m04", "language": "hinglish", "message": "Mujhe size exchange karwana hai", "expected": "RETURN_REFUND"},
+  {"id": "m05", "language": "hinglish", "message": "Delivery address change karna hai", "expected": "ADDRESS_CHANGE"},
+  {"id": "m06", "language": "english", "message": "Where is my parcel? Order #GK12345 was placed 5 days ago.", "expected": "ORDER_STATUS"},
+  {"id": "m07", "language": "english", "message": "Please cancel my order GK55501, I ordered it by mistake.", "expected": "CANCELLATION"},
+  {"id": "m08", "language": "english", "message": "I received a damaged item and want my money back.", "expected": "RETURN_REFUND"},
+  {"id": "m09", "language": "english", "message": "Is the blue kurta available in XL?", "expected": "PRODUCT_QUERY"},
+  {"id": "m10", "language": "hindi", "message": "मेरा ऑर्डर कब आएगा?", "expected": "ORDER_STATUS"},
+  {"id": "m11", "language": "hindi", "message": "मुझे अपना ऑर्डर रद्द करना है", "expected": "CANCELLATION"},
+  {"id": "m12", "language": "hindi", "message": "रिफंड अभी तक नहीं मिला", "expected": "RETURN_REFUND"},
+  {"id": "m13", "language": "hinglish", "message": "UPI se do baar payment ho gaya bhai", "expected": "PAYMENT_ISSUE"},
+  {"id": "m14", "language": "hinglish", "message": "ordr cancl krdo pls, refund bhi chahiye", "expected": "CANCELLATION"},
+  {"id": "m15", "language": "hinglish", "message": "delivery partner ka phone nahi lag raha, parcel aaj aana tha", "expected": "ORDER_STATUS"},
+  {"id": "m16", "language": "hinglish", "message": "Galat pincode daal diya, naya address bhejun?", "expected": "ADDRESS_CHANGE"},
+  {"id": "m17", "language": "hinglish", "message": "prepaid karne pe koi discount milega kya", "expected": "PRODUCT_QUERY"},
+  {"id": "m18", "language": "english", "message": "Do you have a store in Pune?", "expected": "OTHER"},
+  {"id": "m19", "language": "hinglish", "message": "hello ji koi hai?", "expected": "OTHER"},
+  {"id": "m20", "language": "hinglish", "message": "Parcel mein galat colour aaya hai, wapas lelo", "expected": "RETURN_REFUND"}
+]

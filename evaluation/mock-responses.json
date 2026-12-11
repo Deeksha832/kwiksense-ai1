@@ -1,0 +1,22 @@
+{
+  "m01": [{"category": "ORDER_STATUS", "confidence": 0.95, "order_id": null, "needs_human": false, "reason": "The customer is asking about delivery of an order."}],
+  "m02": [{"category": "PAYMENT_ISSUE", "confidence": 0.93, "order_id": null, "needs_human": false, "reason": "The customer reports a payment problem."}],
+  "m03": [{"category": "OTHER", "confidence": 0.45, "order_id": null, "needs_human": false, "reason": "The request does not match a specific category."}],
+  "m04": [{"category": "RETURN_REFUND", "confidence": 0.92, "order_id": null, "needs_human": false, "reason": "The customer wants a return, exchange or refund."}],
+  "m05": [{"category": "ADDRESS_CHANGE", "confidence": 0.97, "order_id": null, "needs_human": false, "reason": "The customer wants to change the delivery address."}],
+  "m06": [{"category": "ORDER_STATUS", "confidence": 0.98, "order_id": "GK12345", "needs_human": false, "reason": "The customer is asking about delivery of an order."}],
+  "m07": [{"category": "CANCELLATION", "confidence": 0.97, "order_id": "GK55501", "needs_human": false, "reason": "The customer wants to cancel an order."}],
+  "m08": [{"category": "RETURN_REFUND", "confidence": 0.9, "order_id": null, "needs_human": false, "reason": "The customer wants a return, exchange or refund."}],
+  "m09": [{"category": "PRODUCT_QUERY", "confidence": 0.94, "order_id": null, "needs_human": false, "reason": "The customer is asking a question before buying."}],
+  "m10": ["{\"category\": \"ORDER_STA", {"category": "ORDER_STATUS", "confidence": 0.9, "order_id": null, "needs_human": false, "reason": "The customer is asking about delivery of an order."}],
+  "m11": [{"category": "CANCELLATION", "confidence": 0.91, "order_id": null, "needs_human": false, "reason": "The customer wants to cancel an order."}],
+  "m12": [{"category": "PAYMENT_ISSUE", "confidence": 0.55, "order_id": null, "needs_human": false, "reason": "The customer reports a payment problem."}],
+  "m13": [{"category": "PAYMENT_ISSUE", "confidence": 0.89, "order_id": null, "needs_human": false, "reason": "The customer reports a payment problem."}],
+  "m14": [{"category": "RETURN_REFUND", "confidence": 0.64, "order_id": null, "needs_human": false, "reason": "The customer wants a return, exchange or refund."}],
+  "m15": [{"category": "ORDER_STATUS", "confidence": 0.82, "order_id": null, "needs_human": false, "reason": "The customer is asking about delivery of an order."}],
+  "m16": [{"category": "ADDRESS_CHANGE", "confidence": 0.88, "order_id": null, "needs_human": false, "reason": "The customer wants to change the delivery address."}],
+  "m17": [{"category": "PRODUCT_QUERY", "confidence": 0.58, "order_id": null, "needs_human": false, "reason": "The customer is asking a question before buying."}],
+  "m18": [{"category": "OTHER", "confidence": 0.8, "order_id": null, "needs_human": false, "reason": "The request does not match a specific category."}],
+  "m19": [{"category": "OTHER", "confidence": 0.7, "order_id": null, "needs_human": false, "reason": "The request does not match a specific category."}],
+  "m20": ["not json", "not json"]
+}
